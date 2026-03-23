@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../App.core/App.core.csproj" Id="e62fc6ff-6162-4180-9d88-dd6b2baa9abc" />
+  <Project Path="../App.WindowsApp/App.WindowsApp.csproj" Id="e894c89d-04be-4be1-8dee-8e6e89532e30" />
+  <Project Path="App.Winforms.csproj" Id="b2c648d3-012b-4e06-80ae-aa748a013010" />
+</Solution>
